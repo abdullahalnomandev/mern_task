@@ -6,8 +6,8 @@
   "type": "module",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
-    "start": "nodemon app.js",
-    "start:prod": "NODE_ENV=production nodemon app.js"
+    "start": "node init && nodemon app.js",
+    "start:prod": "node init && NODE_ENV=production nodemon app.js"
   },
   "keywords": [],
   "author": "",
